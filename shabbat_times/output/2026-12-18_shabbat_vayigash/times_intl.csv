@@ -1,0 +1,27 @@
+city,country,tz,calendar,column,date,what,local_time
+Toronto,Canada,America/Toronto,Diaspora,c0,2026-12-18,candles,2026-12-18 16:24
+Toronto,Canada,America/Toronto,Diaspora,end,2026-12-19,end,2026-12-19 17:31
+Montreal,Canada,America/Toronto,Diaspora,c0,2026-12-18,candles,2026-12-18 15:54
+Montreal,Canada,America/Toronto,Diaspora,end,2026-12-19,end,2026-12-19 17:03
+Mexico City,Mexico,America/Mexico_City,Diaspora,c0,2026-12-18,candles,2026-12-18 17:44
+Mexico City,Mexico,America/Mexico_City,Diaspora,end,2026-12-19,end,2026-12-19 18:38
+Buenos Aires,Argentina,America/Argentina/Buenos_Aires,Diaspora,c0,2026-12-18,candles,2026-12-18 19:46
+Buenos Aires,Argentina,America/Argentina/Buenos_Aires,Diaspora,end,2026-12-19,end,2026-12-19 20:49
+London,UK,Europe/London,Diaspora,c0,2026-12-18,candles,2026-12-18 15:34
+London,UK,Europe/London,Diaspora,end,2026-12-19,end,2026-12-19 16:51
+Paris,France,Europe/Paris,Diaspora,c0,2026-12-18,candles,2026-12-18 16:36
+Paris,France,Europe/Paris,Diaspora,end,2026-12-19,end,2026-12-19 17:50
+Antwerp,Belgium,Europe/Brussels,Diaspora,c0,2026-12-18,candles,2026-12-18 16:17
+Antwerp,Belgium,Europe/Brussels,Diaspora,end,2026-12-19,end,2026-12-19 17:34
+Johannesburg,South Africa,Africa/Johannesburg,Diaspora,c0,2026-12-18,candles,2026-12-18 18:39
+Johannesburg,South Africa,Africa/Johannesburg,Diaspora,end,2026-12-19,end,2026-12-19 19:38
+Melbourne,Australia,Australia/Melbourne,Diaspora,c0,2026-12-18,candles,2026-12-18 20:22
+Melbourne,Australia,Australia/Melbourne,Diaspora,end,2026-12-19,end,2026-12-19 21:28
+Jerusalem,Israel,Asia/Jerusalem,Israel,i0_0,2026-12-18,candles,2026-12-18 15:58
+Jerusalem,Israel,Asia/Jerusalem,Israel,ie0,2026-12-19,end,2026-12-19 17:18
+Tel Aviv,Israel,Asia/Jerusalem,Israel,i0_0,2026-12-18,candles,2026-12-18 16:19
+Tel Aviv,Israel,Asia/Jerusalem,Israel,ie0,2026-12-19,end,2026-12-19 17:19
+Bnei Brak,Israel,Asia/Jerusalem,Israel,i0_0,2026-12-18,candles,2026-12-18 16:18
+Bnei Brak,Israel,Asia/Jerusalem,Israel,ie0,2026-12-19,end,2026-12-19 17:19
+Haifa,Israel,Asia/Jerusalem,Israel,i0_0,2026-12-18,candles,2026-12-18 16:06
+Haifa,Israel,Asia/Jerusalem,Israel,ie0,2026-12-19,end,2026-12-19 17:17

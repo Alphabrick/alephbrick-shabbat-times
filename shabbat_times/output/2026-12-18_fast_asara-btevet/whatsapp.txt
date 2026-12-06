@@ -1,0 +1,61 @@
+*Fast Day Times · Asara B’Tevet*
+עשרה בטבת
+Sunday, December 20, 2026
+
+_Fast begins · a.m. (dawn) / Fast ends · p.m. (nightfall)_
+```
+Brooklyn NY        5:47 /  5:09
+Manhattan NY       5:48 /  5:08
+Queens NY          5:47 /  5:08
+Five Towns NY      5:46 /  5:08
+Monsey NY          5:49 /  5:08
+Lakewood NJ        5:48 /  5:11
+Passaic NJ         5:48 /  5:09
+Teaneck NJ         5:48 /  5:08
+Philadelphia PA    5:51 /  5:15
+Pittsburgh PA      6:11 /  5:33
+Baltimore MD       5:56 /  5:23
+Washington DC      5:57 /  5:25
+Boston MA          5:39 /  4:53
+Cleveland OH       6:20 /  5:37
+Detroit MI         6:27 /  5:41
+Chicago IL         5:44 /  5:00
+St. Louis MO       5:49 /  5:18
+Atlanta GA         6:18 /  6:06
+Miami FL           5:49 /  6:05
+Boca Raton FL      5:50 /  6:03
+Dallas TX          6:06 /  5:58
+Houston TX         5:56 /  5:58
+Denver CO          5:50 /  5:15
+Phoenix AZ         6:08 /  5:57
+Las Vegas NV       5:25 /  5:04
+Los Angeles CA     5:34 /  5:21
+San Francisco CA   5:57 /  5:29
+Seattle WA         6:13 /  5:03
+```
+
+*International · local time in each city*
+_Around the world: Fast begins · dawn / Fast ends · nightfall_
+```
+Toronto CA        6:14 /  5:23
+Montreal CA       5:54 /  4:54
+Mexico City MX    5:55 /  6:32
+Buenos Aires AR   4:04 /  8:42
+London UK         6:12 /  4:41
+Paris FR          6:56 /  5:40
+Antwerp BE        6:53 /  5:24
+Johannesburg ZA   3:52 /  7:31
+Melbourne AU      4:14 /  9:19
+```
+_Israel (Israel calendar): Fast begins · dawn / Fast ends · nightfall_
+```
+Jerusalem   5:17 /  4:54
+Tel Aviv    5:19 /  4:55
+Bnei Brak   5:19 /  4:55
+Haifa       5:19 /  4:52
+```
+
+Fast begins at dawn (alot hashachar) and ends at nightfall (tzeit).
+Times calculated for each city; local calendars may differ — follow your community’s custom.
+
+Wishing everyone an easy and meaningful fast. — Aleph Brick

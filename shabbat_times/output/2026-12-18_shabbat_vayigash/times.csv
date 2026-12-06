@@ -1,0 +1,29 @@
+city,state,tz,c0 (2026-12-18 candles),end (2026-12-19 end)
+Brooklyn,NY,America/New_York,2026-12-18 16:12,2026-12-19 17:16
+Manhattan,NY,America/New_York,2026-12-18 16:12,2026-12-19 17:16
+Queens,NY,America/New_York,2026-12-18 16:11,2026-12-19 17:16
+Five Towns,NY,America/New_York,2026-12-18 16:11,2026-12-19 17:16
+Monsey,NY,America/New_York,2026-12-18 16:11,2026-12-19 17:16
+Lakewood,NJ,America/New_York,2026-12-18 16:15,2026-12-19 17:19
+Passaic,NJ,America/New_York,2026-12-18 16:12,2026-12-19 17:17
+Teaneck,NJ,America/New_York,2026-12-18 16:11,2026-12-19 17:16
+Philadelphia,PA,America/New_York,2026-12-18 16:19,2026-12-19 17:23
+Pittsburgh,PA,America/New_York,2026-12-18 16:37,2026-12-19 17:41
+Baltimore,MD,America/New_York,2026-12-18 16:27,2026-12-19 17:30
+Washington,DC,America/New_York,2026-12-18 16:30,2026-12-19 17:33
+Boston,MA,America/New_York,2026-12-18 15:55,2026-12-19 17:01
+Cleveland,OH,America/New_York,2026-12-18 16:40,2026-12-19 17:45
+Detroit,MI,America/Detroit,2026-12-18 16:43,2026-12-19 17:49
+Chicago,IL,America/Chicago,2026-12-18 16:03,2026-12-19 17:08
+St. Louis,MO,America/Chicago,2026-12-18 16:23,2026-12-19 17:26
+Atlanta,GA,America/New_York,2026-12-18 17:13,2026-12-19 18:13
+Miami,FL,America/New_York,2026-12-18 17:15,2026-12-19 18:11
+Boca Raton,FL,America/New_York,2026-12-18 17:13,2026-12-19 18:10
+Dallas,TX,America/Chicago,2026-12-18 17:05,2026-12-19 18:05
+Houston,TX,America/Chicago,2026-12-18 17:07,2026-12-19 18:05
+Denver,CO,America/Denver,2026-12-18 16:19,2026-12-19 17:23
+Phoenix,AZ,America/Phoenix,2026-12-18 17:05,2026-12-19 18:04
+Las Vegas,NV,America/Los_Angeles,2026-12-18 16:10,2026-12-19 17:11
+Los Angeles,CA,America/Los_Angeles,2026-12-18 16:28,2026-12-19 17:28
+San Francisco,CA,America/Los_Angeles,2026-12-18 16:34,2026-12-19 17:37
+Seattle,WA,America/Los_Angeles,2026-12-18 16:01,2026-12-19 17:12

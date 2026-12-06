@@ -1,0 +1,27 @@
+city,country,tz,calendar,column,date,what,local_time
+Toronto,Canada,America/Toronto,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 06:14
+Toronto,Canada,America/Toronto,Diaspora,e,2026-12-20,fast_end,2026-12-20 17:23
+Montreal,Canada,America/Toronto,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 05:54
+Montreal,Canada,America/Toronto,Diaspora,e,2026-12-20,fast_end,2026-12-20 16:54
+Mexico City,Mexico,America/Mexico_City,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 05:55
+Mexico City,Mexico,America/Mexico_City,Diaspora,e,2026-12-20,fast_end,2026-12-20 18:32
+Buenos Aires,Argentina,America/Argentina/Buenos_Aires,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 04:04
+Buenos Aires,Argentina,America/Argentina/Buenos_Aires,Diaspora,e,2026-12-20,fast_end,2026-12-20 20:42
+London,UK,Europe/London,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 06:12
+London,UK,Europe/London,Diaspora,e,2026-12-20,fast_end,2026-12-20 16:41
+Paris,France,Europe/Paris,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 06:56
+Paris,France,Europe/Paris,Diaspora,e,2026-12-20,fast_end,2026-12-20 17:40
+Antwerp,Belgium,Europe/Brussels,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 06:53
+Antwerp,Belgium,Europe/Brussels,Diaspora,e,2026-12-20,fast_end,2026-12-20 17:24
+Johannesburg,South Africa,Africa/Johannesburg,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 03:52
+Johannesburg,South Africa,Africa/Johannesburg,Diaspora,e,2026-12-20,fast_end,2026-12-20 19:31
+Melbourne,Australia,Australia/Melbourne,Diaspora,b,2026-12-20,fast_begin_alot,2026-12-20 04:14
+Melbourne,Australia,Australia/Melbourne,Diaspora,e,2026-12-20,fast_end,2026-12-20 21:19
+Jerusalem,Israel,Asia/Jerusalem,Israel,b,2026-12-20,fast_begin_alot,2026-12-20 05:17
+Jerusalem,Israel,Asia/Jerusalem,Israel,e,2026-12-20,fast_end,2026-12-20 16:54
+Tel Aviv,Israel,Asia/Jerusalem,Israel,b,2026-12-20,fast_begin_alot,2026-12-20 05:19
+Tel Aviv,Israel,Asia/Jerusalem,Israel,e,2026-12-20,fast_end,2026-12-20 16:55
+Bnei Brak,Israel,Asia/Jerusalem,Israel,b,2026-12-20,fast_begin_alot,2026-12-20 05:19
+Bnei Brak,Israel,Asia/Jerusalem,Israel,e,2026-12-20,fast_end,2026-12-20 16:55
+Haifa,Israel,Asia/Jerusalem,Israel,b,2026-12-20,fast_begin_alot,2026-12-20 05:19
+Haifa,Israel,Asia/Jerusalem,Israel,e,2026-12-20,fast_end,2026-12-20 16:52
