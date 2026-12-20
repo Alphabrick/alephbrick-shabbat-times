@@ -1,0 +1,27 @@
+city,country,tz,calendar,column,date,what,local_time
+Toronto,Canada,America/Toronto,Diaspora,c0,2027-01-01,candles,2027-01-01 16:33
+Toronto,Canada,America/Toronto,Diaspora,end,2027-01-02,end,2027-01-02 17:40
+Montreal,Canada,America/Toronto,Diaspora,c0,2027-01-01,candles,2027-01-01 16:03
+Montreal,Canada,America/Toronto,Diaspora,end,2027-01-02,end,2027-01-02 17:12
+Mexico City,Mexico,America/Mexico_City,Diaspora,c0,2027-01-01,candles,2027-01-01 17:51
+Mexico City,Mexico,America/Mexico_City,Diaspora,end,2027-01-02,end,2027-01-02 18:46
+Buenos Aires,Argentina,America/Argentina/Buenos_Aires,Diaspora,c0,2027-01-01,candles,2027-01-01 19:51
+Buenos Aires,Argentina,America/Argentina/Buenos_Aires,Diaspora,end,2027-01-02,end,2027-01-02 20:54
+London,UK,Europe/London,Diaspora,c0,2027-01-01,candles,2027-01-01 15:43
+London,UK,Europe/London,Diaspora,end,2027-01-02,end,2027-01-02 17:01
+Paris,France,Europe/Paris,Diaspora,c0,2027-01-01,candles,2027-01-01 16:46
+Paris,France,Europe/Paris,Diaspora,end,2027-01-02,end,2027-01-02 17:59
+Antwerp,Belgium,Europe/Brussels,Diaspora,c0,2027-01-01,candles,2027-01-01 16:27
+Antwerp,Belgium,Europe/Brussels,Diaspora,end,2027-01-02,end,2027-01-02 17:44
+Johannesburg,South Africa,Africa/Johannesburg,Diaspora,c0,2027-01-01,candles,2027-01-01 18:45
+Johannesburg,South Africa,Africa/Johannesburg,Diaspora,end,2027-01-02,end,2027-01-02 19:43
+Melbourne,Australia,Australia/Melbourne,Diaspora,c0,2027-01-01,candles,2027-01-01 20:27
+Melbourne,Australia,Australia/Melbourne,Diaspora,end,2027-01-02,end,2027-01-02 21:32
+Jerusalem,Israel,Asia/Jerusalem,Israel,i0_0,2027-01-01,candles,2027-01-01 16:06
+Jerusalem,Israel,Asia/Jerusalem,Israel,ie0,2027-01-02,end,2027-01-02 17:26
+Tel Aviv,Israel,Asia/Jerusalem,Israel,i0_0,2027-01-01,candles,2027-01-01 16:27
+Tel Aviv,Israel,Asia/Jerusalem,Israel,ie0,2027-01-02,end,2027-01-02 17:28
+Bnei Brak,Israel,Asia/Jerusalem,Israel,i0_0,2027-01-01,candles,2027-01-01 16:26
+Bnei Brak,Israel,Asia/Jerusalem,Israel,ie0,2027-01-02,end,2027-01-02 17:27
+Haifa,Israel,Asia/Jerusalem,Israel,i0_0,2027-01-01,candles,2027-01-01 16:14
+Haifa,Israel,Asia/Jerusalem,Israel,ie0,2027-01-02,end,2027-01-02 17:25

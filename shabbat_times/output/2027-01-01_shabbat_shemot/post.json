@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01_shabbat",
+ "kind": "shabbat",
+ "title_en": "Parshat Shemot",
+ "title_he": "פרשת שמות",
+ "hebrew_dates": [
+  "כ״ג טבת תשפ״ז"
+ ],
+ "post_time_et": "2027-01-01T08:00:00-05:00",
+ "story_reshare_et": "",
+ "files": {
+  "4x5": [
+   "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_4x5_s1.png"
+  ],
+  "1x1": [
+   "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_1x1_s1a.png",
+   "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_1x1_s1b.png"
+  ],
+  "9x16": [
+   "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_9x16_s1.png"
+  ]
+ },
+ "feed_carousel": [
+  "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_4x5_s1.png"
+ ],
+ "story": [
+  "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_9x16_s1.png"
+ ],
+ "square": [
+  "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_1x1_s1a.png",
+  "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_1x1_s1b.png"
+ ],
+ "torah_only": true,
+ "status": "DRAFT",
+ "international": {
+  "mode": "carousel",
+  "post_time_et": "2027-01-01T08:00:00-05:00",
+  "files": {
+   "4x5": [
+    "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_intl_4x5_s1.png"
+   ],
+   "1x1": [
+    "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_intl_1x1_s1a.png",
+    "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_intl_1x1_s1b.png"
+   ],
+   "9x16": [
+    "2027-01-01_shabbat_shemot/ABC_TIMES_2027-01-01_shabbat_intl_9x16_s1.png"
+   ]
+  },
+  "israel_label": "Parshat Shemot",
+  "israel_label_he": "פרשת שמות",
+  "israel_differs": false
+ },
+ "background": {
+  "concept": "dusk",
+  "variant": "shabbat"
+ },
+ "rabbinic_screen": "Content PASS (internal AI screen, abc-rabbinic-review v2.0, not a rabbi); OWNER POLICY DECISION on the zmanim opinions shown (end = tzeit 8.5 deg; Tisha B'Av end 6.45 deg as on Hebcal); owner visual approval required"
+}
