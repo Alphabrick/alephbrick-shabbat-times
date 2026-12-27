@@ -1,0 +1,29 @@
+city,state,tz,c0 (2027-01-08 candles),end (2027-01-09 end)
+Brooklyn,NY,America/New_York,2027-01-08 16:27,2027-01-09 17:31
+Manhattan,NY,America/New_York,2027-01-08 16:27,2027-01-09 17:31
+Queens,NY,America/New_York,2027-01-08 16:27,2027-01-09 17:31
+Five Towns,NY,America/New_York,2027-01-08 16:26,2027-01-09 17:31
+Monsey,NY,America/New_York,2027-01-08 16:26,2027-01-09 17:31
+Lakewood,NJ,America/New_York,2027-01-08 16:30,2027-01-09 17:34
+Passaic,NJ,America/New_York,2027-01-08 16:27,2027-01-09 17:32
+Teaneck,NJ,America/New_York,2027-01-08 16:27,2027-01-09 17:31
+Philadelphia,PA,America/New_York,2027-01-08 16:34,2027-01-09 17:38
+Pittsburgh,PA,America/New_York,2027-01-08 16:52,2027-01-09 17:56
+Baltimore,MD,America/New_York,2027-01-08 16:42,2027-01-09 17:45
+Washington,DC,America/New_York,2027-01-08 16:45,2027-01-09 17:47
+Boston,MA,America/New_York,2027-01-08 16:10,2027-01-09 17:16
+Cleveland,OH,America/New_York,2027-01-08 16:56,2027-01-09 18:01
+Detroit,MI,America/Detroit,2027-01-08 16:59,2027-01-09 18:04
+Chicago,IL,America/Chicago,2027-01-08 16:18,2027-01-09 17:24
+St. Louis,MO,America/Chicago,2027-01-08 16:38,2027-01-09 17:41
+Atlanta,GA,America/New_York,2027-01-08 17:27,2027-01-09 18:27
+Miami,FL,America/New_York,2027-01-08 17:28,2027-01-09 18:24
+Boca Raton,FL,America/New_York,2027-01-08 17:26,2027-01-09 18:22
+Dallas,TX,America/Chicago,2027-01-08 17:19,2027-01-09 18:18
+Houston,TX,America/Chicago,2027-01-08 17:20,2027-01-09 18:18
+Denver,CO,America/Denver,2027-01-08 16:34,2027-01-09 17:38
+Phoenix,AZ,America/Phoenix,2027-01-08 17:19,2027-01-09 18:18
+Las Vegas,NV,America/Los_Angeles,2027-01-08 16:24,2027-01-09 17:25
+Los Angeles,CA,America/Los_Angeles,2027-01-08 16:42,2027-01-09 17:42
+San Francisco,CA,America/Los_Angeles,2027-01-08 16:49,2027-01-09 17:51
+Seattle,WA,America/Los_Angeles,2027-01-08 16:18,2027-01-09 17:29
